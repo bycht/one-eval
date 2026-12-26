@@ -7,7 +7,7 @@ The one-eval plugin bundles the `evaluate` skill and a local runtime bridge to t
 Requires Git, Node.js 22.22 or newer, npm and a Codex client supporting local/repository plugins. The compatibility manifest supports the locally verified Codex CLI 0.144.6 format. Public directory listing is a separate submission process; this repository does not claim directory approval.
 
 ```sh
-codex plugin marketplace add okht/one-eval --ref main
+codex plugin marketplace add bycht/one-eval --ref main
 codex plugin add one-eval@one-eval-plugins
 codex plugin list --marketplace one-eval-plugins --json
 ```
@@ -41,7 +41,7 @@ Commands after setup accept the [same arguments and JSON protocol as the CLI](ag
 Use a clean checkout as a local marketplace while developing:
 
 ```sh
-git clone https://github.com/okht/one-eval.git
+git clone https://github.com/bycht/one-eval.git
 codex plugin marketplace add ./one-eval
 codex plugin add one-eval@one-eval-plugins
 ```

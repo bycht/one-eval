@@ -9,7 +9,7 @@ An agent-facing CLI and TypeScript library for isolated, repeatable evaluation o
 Install the repository plugin to let Codex prepare and run evaluations through the same CLI:
 
 ```sh
-codex plugin marketplace add okht/one-eval --ref main
+codex plugin marketplace add bycht/one-eval --ref main
 codex plugin add one-eval@one-eval-plugins
 ```
 
